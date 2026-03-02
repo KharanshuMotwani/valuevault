@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ValueVault - Your one-stop-shop for general consumer goods. Shop the best deals with variety, trust, and speed.">
+    <title>ValueVault | The Ultimate One-Stop-Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Shopify JS Buy SDK -->
+    <script src="https://sdks.shopifycdn.com/js-buy-sdk/v2/latest/index.umd.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <span>Free Shipping on Orders Over $50!</span>
+            <div class="top-bar-links">
+                <a href="#">Track Order</a>
+                <a href="#">Customer Service</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#" id="logo-link">Value<span class="gold-text">Vault</span></a>
+            </div>
+
+            <div class="search-container">
+                <form class="search-form" id="search-form">
+                    <input type="text" id="global-search" placeholder="Search for products, brands, and more..."
+                        autocomplete="off">
+                    <button type="submit" class="search-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+                    <div class="search-suggestions" id="search-suggestions">
+                        <!-- Suggestions will populate here -->
+                    </div>
+                </form>
+            </div>
+
+            <div class="header-actions">
+                <a href="#" class="action-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    <span>Account</span>
+                </a>
+                <a href="#" class="action-icon cart-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span>Cart</span>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu (Mega Menu Support) -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-links">
+                <li class="nav-item"><a href="#" class="active" id="nav-home">Home</a></li>
+                <li class="nav-item has-dropdown">
+                    <a href="#">Electronics</a>
+                    <div class="mega-menu">
+                        <div class="mega-column">
+                            <h4>Audio & Video</h4>
+                            <ul>
+                                <li><a href="#">Headphones</a></li>
+                                <li><a href="#">Speakers</a></li>
+                                <li><a href="#">Televisions</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-column">
+                            <h4>Smart Devices</h4>
+                            <ul>
+                                <li><a href="#">Smartphones</a></li>
+                                <li><a href="#">Tablets</a></li>
+                                <li><a href="#">Smart Watches</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-column">
+                            <h4>Accessories</h4>
+                            <ul>
+                                <li><a href="#">Cables & Chargers</a></li>
+                                <li><a href="#">Phone Cases</a></li>
+                                <li><a href="#">Power Banks</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="#">Fashion</a></li>
+                <li class="nav-item"><a href="#">Home Decor</a></li>
+                <li class="nav-item"><a href="#">Beauty</a></li>
+                <li class="nav-item"><a href="#">Sports & Outdoors</a></li>
+                <li class="nav-item"><a href="#">Toys & Games</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- App Content Wrapper -->
+    <main id="app-content">
+        <!-- Views will be dynamically swapped here by JS -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Value<span class="gold-text">Vault</span></h3>
+                <p>Your ultimate one-stop-shop for quality consumer goods, focusing on variety, trust, and speed.</p>
+                <div class="trust-icons-footer">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal" height="24">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Mastercard_2019_logo.svg"
+                        alt="Mastercard" height="24">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa"
+                        height="16">
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Policies</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return & Refund Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 ValueVault. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Templates for Views -->
+    <!-- Home View Template -->
+    <template id="view-home">
+        <!-- Hero Banner -->
+        <section class="hero-banner">
+            <div class="hero-content">
+                <h1>Massive Seasonal Sale</h1>
+                <p>Up to 50% OFF on Top Trending Brands.<br>Fast Shipping. Trusted by Millions.</p>
+                <button class="btn btn-primary btn-large">Shop Now</button>
+            </div>
+        </section>
+
+        <!-- Shop by Category Icons -->
+        <section class="category-section container section-padding">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <a href="#" class="category-card">
+                    <div class="category-icon">📱</div>
+                    <span>Electronics</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon">👕</div>
+                    <span>Fashion</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon">🛋️</div>
+                    <span>Home Decor</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon">💄</div>
+                    <span>Beauty</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon">⚽</div>
+                    <span>Sports</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon">🧸</div>
+                    <span>Toys</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Trending Now Product Grid -->
+        <section class="trending-section container section-padding">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="product-grid" id="trending-products">
+                <!-- Products will be injected here via JS -->
+            </div>
+        </section>
+
+        <!-- Value Propositions -->
+        <section class="value-props">
+            <div class="container value-grid">
+                <div class="value-item">
+                    <div class="value-icon">🚚</div>
+                    <h3>Fast & Free Shipping</h3>
+                    <p>On all orders over $50</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🛡️</div>
+                    <h3>Secure Shopping</h3>
+                    <p>100% secure payment</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">↩️</div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🎧</div>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated customer service</p>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- Product View Template -->
+    <template id="view-product">
+        <div class="container product-page-padding">
+            <!-- Breadcrumbs -->
+            <div class="breadcrumbs">
+                <a href="#" class="breadcrumb-home">Home</a> &gt;
+                <a href="#" id="breadcrumb-category">Electronics</a> &gt;
+                <span id="breadcrumb-current">Premium Noise-Cancelling Headphones</span>
+            </div>
+
+            <div class="product-layout">
+                <!-- Image Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image-container">
+                        <img id="main-product-image" src="" alt="Product Image">
+                    </div>
+                    <div class="thumbnail-list" id="thumbnail-list">
+                        <!-- Thumbnails injected via JS -->
+                    </div>
+                </div>
+
+                <!-- Product Details -->
+                <div class="product-details">
+                    <h1 class="product-title" id="product-title">Premium Noise-Cancelling Headphones</h1>
+                    <div class="product-rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="review-count">(1,248 reviews)</span>
+                    </div>
+
+                    <div class="product-pricing">
+                        <span class="current-price" id="current-price">$129.99</span>
+                        <span class="original-price" id="original-price">$199.99</span>
+                        <span class="discount-badge" id="discount-badge">Save 35%</span>
+                    </div>
+
+                    <!-- Tiered Pricing Info -->
+                    <div class="tiered-pricing" id="tiered-pricing">
+                        <h4>Buy More, Save More</h4>
+                        <div class="tier-grid">
+                            <div class="tier-item active" data-qty="1">
+                                <span class="tier-qty">1 Item</span>
+                                <span class="tier-price">$129.99/ea</span>
+                            </div>
+                            <div class="tier-item" data-qty="2">
+                                <span class="tier-qty">2 Items</span>
+                                <span class="tier-price">$119.99/ea</span>
+                                <span class="tier-highlight">Best Value</span>
+                            </div>
+                            <div class="tier-item" data-qty="3">
+                                <span class="tier-qty">3+ Items</span>
+                                <span class="tier-price">$109.99/ea</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-description" id="product-description">
+                        <p>Experience pure sound with these premium noise-cancelling headphones. Featuring 40hr battery
+                            life, ultra-comfortable ear cushions, and deep bass.</p>
+                        <ul class="feature-list">
+                            <li>Active Noise Cancellation (ANC)</li>
+                            <li>40 hours of playtime on a single charge</li>
+                            <li>Bluetooth 5.2 for seamless connectivity</li>
+                            <li>Built-in microphone for clear calls</li>
+                        </ul>
+                    </div>
+
+                    <!-- Variants Selection -->
+                    <div class="product-variants" id="product-variants">
+                        <div class="variant-group">
+                            <label>Color: <span id="selected-color">Matte Black</span></label>
+                            <div class="color-options">
+                                <button class="color-btn active" style="background-color: #222;"
+                                    data-color="Matte Black" title="Matte Black"></button>
+                                <button class="color-btn" style="background-color: #E2DFD2;" data-color="Lunar White"
+                                    title="Lunar White"></button>
+                                <button class="color-btn" style="background-color: #0F2C59;" data-color="Navy Blue"
+                                    title="Navy Blue"></button>
+                            </div>
+                        </div>
+                        <div class="variant-group">
+                            <label>Warranty:</label>
+                            <select class="variant-select" id="warranty-select">
+                                <option value="standard">Standard 1-Year (Included)</option>
+                                <option value="extended">Extended 3-Year (+$19.99)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Add to Cart Actions -->
+                    <div class="product-actions">
+                        <div class="quantity-selector">
+                            <button class="qty-btn" id="qty-minus">-</button>
+                            <input type="number" id="qty-input" value="1" min="1" max="99">
+                            <button class="qty-btn" id="qty-plus">+</button>
+                        </div>
+                        <button class="btn btn-primary add-to-cart-btn" id="add-to-cart-btn">
+                            Add to Cart
+                        </button>
+                    </div>
+
+                    <button class="btn btn-secondary buy-now-btn">
+                        Buy It Now
+                    </button>
+
+                    <!-- Trust Badges -->
+                    <div class="trust-badges-section">
+                        <p class="trust-text">🔒 Guaranteed Safe & Secure Checkout</p>
+                        <div class="trust-icons">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_Pay_logo.svg"
+                                alt="Apple Pay">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg"
+                                alt="Visa">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Mastercard_2019_logo.svg"
+                                alt="Mastercard">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Amex_logo.svg" alt="Amex">
+                        </div>
+                        <div class="trust-features">
+                            <span>✅ 30-Day Money Back Guarantee</span>
+                            <span>✅ Real Customer Support</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Frequently Bought Together -->
+            <section class="fbt-section">
+                <h3 class="section-title-small">Frequently Bought Together</h3>
+                <div class="fbt-container">
+                    <div class="fbt-items">
+                        <div class="fbt-item">
+                            <img src="" class="fbt-img" id="fbt-img-1" alt="Main Item">
+                            <span>This Item</span>
+                            <strong>$129.99</strong>
+                        </div>
+                        <div class="fbt-plus">+</div>
+                        <div class="fbt-item">
+                            <img src="" class="fbt-img" id="fbt-img-2" alt="Accessory">
+                            <span>Hard Shell Case</span>
+                            <strong>$24.99</strong>
+                        </div>
+                        <div class="fbt-plus">+</div>
+                        <div class="fbt-item">
+                            <img src="" class="fbt-img" id="fbt-img-3" alt="Accessory 2">
+                            <span>Headphone Stand</span>
+                            <strong>$19.99</strong>
+                        </div>
+                    </div>
+                    <div class="fbt-total-actions">
+                        <div class="fbt-total-price">Total Price: <strong>$174.97</strong></div>
+                        <button class="btn btn-primary btn-sm">Add All to Cart</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </template>
+</body>
+
+</html>
